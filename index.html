@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dinesh | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <!-- Cursor glow effect -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- Particles background -->
+    <canvas id="particles"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">&lt;Dinesh /&gt;</a>
+            <div class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <button class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-badge">Available for opportunities</div>
+            <h1 class="hero-title">
+                Hi, I'm <span class="gradient-text">Dinesh</span>
+            </h1>
+            <div class="hero-typewriter">
+                <span id="typewriter"></span><span class="cursor-blink">|</span>
+            </div>
+            <p class="hero-description">
+                A passionate developer who loves building things for the web.
+                I turn complex problems into elegant, user-friendly solutions.
+            </p>
+            <div class="hero-cta">
+                <a href="#projects" class="btn btn-primary">
+                    <span>View My Work</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href="#contact" class="btn btn-outline">
+                    <span>Get In Touch</span>
+                </a>
+            </div>
+            <div class="hero-social">
+                <a href="https://github.com/Dinesh280800" target="_blank" class="social-link" aria-label="GitHub">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="https://linkedin.com/in/" target="_blank" class="social-link" aria-label="LinkedIn">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+                <a href="mailto:your-email@example.com" class="social-link" aria-label="Email">
+                    <i class="fas fa-envelope"></i>
+                </a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="code-window">
+                <div class="code-header">
+                    <span class="dot red"></span>
+                    <span class="dot yellow"></span>
+                    <span class="dot green"></span>
+                    <span class="code-title">portfolio.js</span>
+                </div>
+                <pre class="code-body"><code><span class="code-keyword">const</span> <span class="code-variable">dinesh</span> = {
+  <span class="code-property">name</span>: <span class="code-string">"Dinesh"</span>,
+  <span class="code-property">role</span>: <span class="code-string">"Full Stack Developer"</span>,
+  <span class="code-property">skills</span>: [<span class="code-string">"Python"</span>, <span class="code-string">"JS"</span>, <span class="code-string">"React"</span>],
+  <span class="code-property">passion</span>: <span class="code-string">"Building cool stuff"</span>,
+  <span class="code-method">sayHi</span>() {
+    <span class="code-keyword">return</span> <span class="code-string">`Welcome to my world!`</span>;
+  }
+};</code></pre>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="section-number">01.</span> About Me
+            </h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>
+                        Hello! I'm Dinesh, a developer with a passion for creating 
+                        digital experiences that live on the internet. I enjoy building 
+                        everything from small business sites to rich interactive web apps.
+                    </p>
+                    <p>
+                        My journey in tech has equipped me with a diverse skill set that 
+                        spans across frontend and backend development. I'm constantly 
+                        learning and adapting to new technologies.
+                    </p>
+                    <div class="about-highlights">
+                        <div class="highlight-card">
+                            <div class="highlight-icon"><i class="fas fa-code"></i></div>
+                            <div class="highlight-info">
+                                <h4>Clean Code</h4>
+                                <p>Writing readable, maintainable code</p>
+                            </div>
+                        </div>
+                        <div class="highlight-card">
+                            <div class="highlight-icon"><i class="fas fa-rocket"></i></div>
+                            <div class="highlight-info">
+                                <h4>Fast Learner</h4>
+                                <p>Quick to adopt new technologies</p>
+                            </div>
+                        </div>
+                        <div class="highlight-card">
+                            <div class="highlight-icon"><i class="fas fa-users"></i></div>
+                            <div class="highlight-info">
+                                <h4>Team Player</h4>
+                                <p>Great at collaboration & communication</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-frame">
+                        <div class="avatar-placeholder">
+                            <i class="fas fa-user-astronaut"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section section-dark" id="skills">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="section-number">02.</span> Skills & Technologies
+            </h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3 class="skill-category-title">
+                        <i class="fas fa-palette"></i> Frontend
+                    </h3>
+                    <div class="skill-items">
+                        <div class="skill-item" data-level="90">
+                            <div class="skill-icon"><i class="fab fa-html5"></i></div>
+                            <span>HTML5</span>
+                            <div class="skill-bar"><div class="skill-fill" style="--level: 90%"></div></div>
+                        </div>
+                        <div class="skill-item" data-level="85">
+                            <div class="skill-icon"><i class="fab fa-css3-alt"></i></div>
+                            <span>CSS3</span>
+                            <div class="skill-bar"><div class="skill-fill" style="--level: 85%"></div></div>
+                        </div>
+                        <div class="skill-item" data-level="85">
+                            <div class="skill-icon"><i class="fab fa-js"></i></div>
+                            <span>JavaScript</span>
+                            <div class="skill-bar"><div class="skill-fill" style="--level: 85%"></div></div>
+                        </div>
+                        <div class="skill-item" data-level="80">
+                            <div class="skill-icon"><i class="fab fa-react"></i></div>
+                            <span>React</span>
+                            <div class="skill-bar"><div class="skill-fill" style="--level: 80%"></div></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3 class="skill-category-title">
+                        <i class="fas fa-server"></i> Backend
+                    </h3>
+                    <div class="skill-items">
+                        <div class="skill-item" data-level="85">
+                            <div class="skill-icon"><i class="fab fa-python"></i></div>
+                            <span>Python</span>
+                            <div class="skill-bar"><div class="skill-fill" style="--level: 85%"></div></div>
+                        </div>
+                        <div class="skill-item" data-level="80">
+                            <div class="skill-icon"><i class="fab fa-node-js"></i></div>
+                            <span>Node.js</span>
+                            <div class="skill-bar"><div class="skill-fill" style="--level: 80%"></div></div>
+                        </div>
+                        <div class="skill-item" data-level="75">
+                            <div class="skill-icon"><i class="fas fa-database"></i></div>
+                            <span>Databases</span>
+                            <div class="skill-bar"><div class="skill-fill" style="--level: 75%"></div></div>
+                        </div>
+                        <div class="skill-item" data-level="70">
+                            <div class="skill-icon"><i class="fab fa-docker"></i></div>
+                            <span>Docker</span>
+                            <div class="skill-bar"><div class="skill-fill" style="--level: 70%"></div></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3 class="skill-category-title">
+                        <i class="fas fa-tools"></i> Tools
+                    </h3>
+                    <div class="skill-items">
+                        <div class="skill-item" data-level="90">
+                            <div class="skill-icon"><i class="fab fa-git-alt"></i></div>
+                            <span>Git</span>
+                            <div class="skill-bar"><div class="skill-fill" style="--level: 90%"></div></div>
+                        </div>
+                        <div class="skill-item" data-level="85">
+                            <div class="skill-icon"><i class="fab fa-linux"></i></div>
+                            <span>Linux</span>
+                            <div class="skill-bar"><div class="skill-fill" style="--level: 85%"></div></div>
+                        </div>
+                        <div class="skill-item" data-level="80">
+                            <div class="skill-icon"><i class="fas fa-terminal"></i></div>
+                            <span>VS Code</span>
+                            <div class="skill-bar"><div class="skill-fill" style="--level: 80%"></div></div>
+                        </div>
+                        <div class="skill-item" data-level="75">
+                            <div class="skill-icon"><i class="fas fa-cloud"></i></div>
+                            <span>Cloud</span>
+                            <div class="skill-bar"><div class="skill-fill" style="--level: 75%"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="section-number">03.</span> Featured Projects
+            </h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <i class="fas fa-globe"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="#" class="project-link" aria-label="View Project"><i class="fas fa-external-link-alt"></i></a>
+                            <a href="https://github.com/Dinesh280800" class="project-link" aria-label="View Code"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-label">Featured Project</span>
+                        <h3 class="project-title">Project One</h3>
+                        <p class="project-description">
+                            A full-stack web application with modern UI/UX design, 
+                            real-time features, and responsive layout.
+                        </p>
+                        <div class="project-tech">
+                            <span>React</span>
+                            <span>Node.js</span>
+                            <span>MongoDB</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="#" class="project-link" aria-label="View Project"><i class="fas fa-external-link-alt"></i></a>
+                            <a href="https://github.com/Dinesh280800" class="project-link" aria-label="View Code"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-label">Featured Project</span>
+                        <h3 class="project-title">Project Two</h3>
+                        <p class="project-description">
+                            An interactive dashboard with data visualization, 
+                            authentication, and API integrations.
+                        </p>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>Django</span>
+                            <span>PostgreSQL</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="#" class="project-link" aria-label="View Project"><i class="fas fa-external-link-alt"></i></a>
+                            <a href="https://github.com/Dinesh280800" class="project-link" aria-label="View Code"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-label">Featured Project</span>
+                        <h3 class="project-title">Project Three</h3>
+                        <p class="project-description">
+                            An AI-powered tool with machine learning capabilities, 
+                            natural language processing, and automation.
+                        </p>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>TensorFlow</span>
+                            <span>FastAPI</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="projects-more">
+                <a href="https://github.com/Dinesh280800?tab=repositories" target="_blank" class="btn btn-outline">
+                    <span>View All Projects on GitHub</span>
+                    <i class="fab fa-github"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-dark" id="contact">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="section-number">04.</span> Get In Touch
+            </h2>
+            <div class="contact-content">
+                <div class="contact-text">
+                    <p>
+                        I'm always open to discussing new projects, creative ideas, 
+                        or opportunities to be part of something amazing. 
+                        Feel free to reach out!
+                    </p>
+                </div>
+                <div class="contact-cards">
+                    <a href="mailto:your-email@example.com" class="contact-card">
+                        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                        <span>Email Me</span>
+                    </a>
+                    <a href="https://github.com/Dinesh280800" target="_blank" class="contact-card">
+                        <div class="contact-icon"><i class="fab fa-github"></i></div>
+                        <span>GitHub</span>
+                    </a>
+                    <a href="https://linkedin.com/in/" target="_blank" class="contact-card">
+                        <div class="contact-icon"><i class="fab fa-linkedin-in"></i></div>
+                        <span>LinkedIn</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>Designed & Built by <span class="gradient-text">Dinesh</span></p>
+            <p class="footer-sub">© 2026 All rights reserved</p>
+        </div>
+    </footer>
+
+    <!-- Scroll to top -->
+    <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
